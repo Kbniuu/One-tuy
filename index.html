@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Connect - Ekosistem Digital Kampus</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Auth Container (Login/Register) -->
+        <div id="auth-container" class="auth-container">
+            <!-- Will be rendered by JS -->
+        </div>
+
+        <!-- Main Layout (Sidebar + Content) -->
+        <div id="main-layout" class="layout hidden">
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <div class="brand">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    <span>CampusDiskusi</span>
+                </div>
+                
+                <nav class="nav-menu">
+                    <a href="#" class="nav-item active" data-page="dashboard">
+                        <i class="fa-solid fa-grid-2"></i> <!-- Fixed icon class later if needed -->
+                        <i class="fa-solid fa-house"></i>
+                        <span>Dashboard</span>
+                    </a>
+                    <a href="#" class="nav-item" data-page="forum">
+                        <i class="fa-solid fa-comments"></i>
+                        <span>Forum Diskusi</span>
+                    </a>
+                    <a href="#" class="nav-item" data-page="market">
+                        <i class="fa-solid fa-store"></i>
+                        <span>Market Kampus</span>
+                    </a>
+                    <a href="#" class="nav-item" data-page="events">
+                        <i class="fa-solid fa-calendar-day"></i>
+                        <span>Event Kampus</span>
+                    </a>
+                    <div class="nav-divider"></div>
+                    <a href="#" class="nav-item" data-page="profile">
+                        <i class="fa-solid fa-user"></i>
+                        <span>Profil Saya</span>
+                    </a>
+                    <a href="#" class="nav-item hidden" id="admin-link" data-page="admin">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>Admin Panel</span>
+                    </a>
+                </nav>
+
+                <div class="user-mini-profile">
+                    <img src="https://ui-avatars.com/api/?name=User&background=random" alt="User" id="sidebar-avatar">
+                    <div class="user-info">
+                        <span class="user-name" id="sidebar-name">Nama User</span>
+                        <span class="user-role" id="sidebar-role">Mahasiswa</span>
+                    </div>
+                    <button id="logout-btn" title="Keluar">
+                        <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                    </button>
+                </div>
+            </aside>
+
+            <!-- Main Content Area -->
+            <main class="main-content">
+                <!-- Top Header -->
+                <header class="top-header">
+                    <div class="header-left">
+                        <h2 id="page-title">Dashboard</h2>
+                    </div>
+                    <div class="header-right">
+                        <div class="search-bar">
+                            <i class="fa-solid fa-search"></i>
+                            <input type="text" id="global-search-input" placeholder="Cari diskusi, barang, atau event...">
+                        </div>
+                        <button class="icon-btn theme-toggle" id="theme-toggle">
+                            <i class="fa-solid fa-moon"></i>
+                        </button>
+                        <button class="icon-btn notification-btn">
+                            <i class="fa-solid fa-bell"></i>
+                            <span class="badge">3</span>
+                        </button>
+                    </div>
+                </header>
+
+                <!-- Dynamic Page Content -->
+                <div id="page-content" class="content-wrapper">
+                    <!-- Content injected by JS -->
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <!-- Modals -->
+    <div id="modal-overlay" class="modal-overlay hidden">
+        <div class="modal-content" id="modal-content">
+            <!-- Modal injected by JS -->
+        </div>
+    </div>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav class="mobile-nav">
+        <a href="#" class="nav-item active" data-page="dashboard">
+            <i class="fa-solid fa-house"></i>
+            <span class="nav-text">Beranda</span>
+        </a>
+        <a href="#" class="nav-item" data-page="forum">
+            <i class="fa-solid fa-comments"></i>
+            <span class="nav-text">Forum</span>
+        </a>
+        <a href="#" class="nav-item middle-item" data-page="market">
+            <i class="fa-solid fa-store"></i>
+        </a>
+        <a href="#" class="nav-item" data-page="events">
+            <i class="fa-solid fa-calendar-day"></i>
+            <span class="nav-text">Event</span>
+        </a>
+        <a href="#" class="nav-item" data-page="profile">
+            <i class="fa-solid fa-user"></i>
+            <span class="nav-text">Profil</span>
+        </a>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>
